@@ -1,0 +1,17 @@
+body{
+
+ 
+}
+.app{
+    background-color: #282c34;
+  text-align: center;
+
+  max-width: 728px;
+  margin: 0 auto;
+}
+section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+}
